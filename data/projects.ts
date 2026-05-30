@@ -8,7 +8,7 @@ export interface Project {
   challenge: string
   solution: string
   stack: string[]
-  mockup: 'chat' | 'line' | 'flex' | 'bracket' | 'score' | 'court' | 'flow'
+  mockup: 'chat' | 'line' | 'flex' | 'bracket' | 'score' | 'court' | 'flow' | 'brain'
   bgGradient: string // tailwind gradient classes for mockup background
 }
 
@@ -25,6 +25,19 @@ export const projects: Project[] = [
     stack: ['React', 'pgvector', 'OpenRouter', 'streaming'],
     mockup: 'chat',
     bgGradient: 'from-[#0e1015] to-[#143157]',
+  },
+  {
+    id: 'bigbrain-platform',
+    title: 'BigBrain — AI 2nd brain for IT & Ops teams',
+    category: 'AI · RAG · INTERNAL OPS',
+    cats: ['ai', 'ops'],
+    challenge:
+      'IT and Ops teams accumulate runbooks, server inventories, and tribal knowledge in five different places — and still spend half their day in chat asking "where do I find…?"',
+    solution:
+      'A self-hosted platform that unifies knowledge base, asset registry, and a lightweight task tracker behind a single conversational agent. Hybrid RAG (BGE-M3 + Postgres FTS, RRF-merged) keeps answers grounded; a tool-use loop with a confirmation modal lets the agent create and update records safely.',
+    stack: ['Next.js 15', 'FastAPI', 'pgvector', 'BGE-M3', 'OpenRouter'],
+    mockup: 'brain',
+    bgGradient: 'from-[#1E1B4B] to-[#0e1015]',
   },
   {
     id: 'line-it-support',
@@ -53,40 +66,40 @@ export const projects: Project[] = [
     bgGradient: 'from-[#312E81] to-[#1E1B4B]',
   },
   {
-    id: 'tournament-scheduling',
-    title: 'Tournament scheduling & bracket engine',
-    category: 'SPORTS · BRACKETS · ENGINE',
-    cats: ['sport'],
-    challenge:
-      'Tournament organizers managing 64+ teams across multiple courts spent days building schedules in spreadsheets — and rebuilding them after every drop-out.',
-    solution:
-      'A scheduling engine that auto-generates conflict-free brackets, handles late entries, and exports printable run-of-show.',
-    stack: ['Next.js', 'PostgreSQL', 'scheduling-engine'],
-    mockup: 'bracket',
-    bgGradient: 'from-[#0e1015] to-[#1E293B]',
-  },
-  {
     id: 'live-scoreboard',
-    title: 'Live basketball scoreboard for OBS streaming',
+    title: 'Live broadcast scoreboard — OBS-ready, any sport',
     category: 'SPORTS · OBS · LIVE',
     cats: ['sport'],
     challenge:
-      'Streaming crews needed a clean, broadcast-quality scoreboard that updated instantly from courtside — with no clunky overlays or browser hacks.',
+      'Streaming crews needed a broadcast-quality scoreboard they could drop into OBS — updated instantly from courtside, themed per tournament, without browser hacks.',
     solution:
-      'A websocket-driven HTML overlay you drop into OBS as a browser source. Operator types the score on a phone, the broadcast updates in <100ms.',
+      'A websocket-driven HTML overlay that loads as an OBS browser source. A mobile-first operator app on the bench updates the broadcast in under 100ms. Themes, sponsor logos, and stat layouts are configured per event.',
     stack: ['WebSockets', 'OBS', 'React', 'Tailwind'],
     mockup: 'score',
     bgGradient: 'from-[#0F172A] to-[#020617]',
   },
   {
+    id: 'tournament-schedule-site',
+    title: 'Public tournament schedule & standings site',
+    category: 'SPORTS · SCHEDULE · FANS',
+    cats: ['sport'],
+    challenge:
+      'Tournament organizers were emailing PDFs and re-posting screenshots every time a match shifted — and fans had no way to follow live results.',
+    solution:
+      'A public schedule site fed by the same realtime backend as the scoreboard. Match cards update the moment a score does; brackets, group standings, and per-team pages stay in sync without anyone re-uploading anything.',
+    stack: ['Next.js', 'PostgreSQL', 'WebSockets'],
+    mockup: 'bracket',
+    bgGradient: 'from-[#0e1015] to-[#1E293B]',
+  },
+  {
     id: '3x3-platform',
-    title: '3x3 basketball tournament platform',
+    title: 'Multi-court 3x3 basketball platform — full broadcast kit',
     category: '3X3 · MULTI-COURT · STREAM',
     cats: ['sport'],
     challenge:
       'A 3x3 basketball league needed multi-court realtime updates, livestream integration, and public-facing brackets — all running on tournament day with zero latency for staff.',
     solution:
-      'A unified platform with court-by-court live state, websocket fan-out, embedded YouTube/Twitch streams, and bracket pages that update the moment the score does.',
+      'The full Nexable scoreboard kit deployed across multiple courts: per-court OBS overlays, mobile operators on every bench, embedded YouTube/Twitch streams, and a fan-facing site updating the moment scores do.',
     stack: ['WebSockets', 'YouTube Live API', 'Next.js', 'Redis'],
     mockup: 'court',
     bgGradient: 'from-[#083344] to-[#080a0d]',

@@ -22,6 +22,13 @@ const ICONS: Record<Product['icon'], JSX.Element> = {
       <polyline points="12 6 12 12 16 14" />
     </>
   ),
+  brain: (
+    <>
+      <path d="M9 3a3 3 0 0 0-3 3 3 3 0 0 0-3 3v3a3 3 0 0 0 3 3 3 3 0 0 0 3 3h0a3 3 0 0 0 3-3V6a3 3 0 0 0-3-3Z" />
+      <path d="M15 3a3 3 0 0 1 3 3 3 3 0 0 1 3 3v3a3 3 0 0 1-3 3 3 3 0 0 1-3 3h0a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3Z" />
+      <path d="M9 12h6" />
+    </>
+  ),
 }
 
 export default function ProductCard({ product, index = 0 }: { product: Product; index?: number }) {

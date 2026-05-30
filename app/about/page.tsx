@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import PageHero from '@/components/sections/PageHero'
 import CtaCard from '@/components/sections/CtaCard'
 import StatCounter from '@/components/StatCounter'
@@ -66,10 +67,29 @@ export default function AboutPage() {
         </div>
       </section>
 
+      {/* BUILT FOR OURSELVES */}
+      <section className="container-x py-20">
+        <div className="reveal max-w-3xl mb-10">
+          <span className="eyebrow">BUILT FOR OURSELVES / 03</span>
+          <h2 className="h-section mt-6">
+            We <span className="accent-italic">dogfood</span> what we build.
+          </h2>
+          <p className="mt-6 text-text-2 text-lg leading-relaxed">
+            BigBrain — our AI-first second brain for IT and Ops — is the same platform we run every
+            day. Asset registry, runbooks, a lightweight task tracker, and a conversational agent
+            that connects them, in one self-hosted app. We open it up to teams that need the same.
+          </p>
+          <div className="mt-7 flex flex-wrap gap-3">
+            <Link href="/products" className="btn btn-ghost">See BigBrain →</Link>
+            <Link href="/showcase" className="btn-link">Or skim the showcase →</Link>
+          </div>
+        </div>
+      </section>
+
       {/* TEAM */}
       <section className="container-x py-24">
         <div className="reveal max-w-3xl mb-14">
-          <span className="eyebrow">THE TEAM / 03</span>
+          <span className="eyebrow">THE TEAM / 04</span>
           <h2 className="h-section mt-6">
             Builders, not <span className="accent-italic">spectators.</span>
           </h2>
@@ -89,7 +109,7 @@ export default function AboutPage() {
       {/* STATS */}
       <section className="container-x py-20">
         <div className="reveal max-w-3xl mb-14">
-          <span className="eyebrow">BY THE NUMBERS / 04</span>
+          <span className="eyebrow">BY THE NUMBERS / 05</span>
           <h2 className="h-section mt-6">
             Track record, <span className="accent-italic">measured.</span>
           </h2>

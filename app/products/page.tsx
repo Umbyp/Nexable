@@ -10,7 +10,7 @@ export default function ProductsPage() {
         eyebrow="WHAT WE BUILD / 01"
         title={
           <>
-            Six products. <span className="accent-italic">One stack.</span>
+            Five products. <span className="accent-italic">One stack.</span>
             <br />
             Built to scale with your team.
           </>

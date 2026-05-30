@@ -7,6 +7,7 @@ import BracketMockup from '@/components/mockups/BracketMockup'
 import ScoreMockup from '@/components/mockups/ScoreMockup'
 import CourtMockup from '@/components/mockups/CourtMockup'
 import FlowMockup from '@/components/mockups/FlowMockup'
+import BrainMockup from '@/components/mockups/BrainMockup'
 
 function Mockup({ kind }: { kind: Project['mockup'] }) {
   switch (kind) {
@@ -17,6 +18,7 @@ function Mockup({ kind }: { kind: Project['mockup'] }) {
     case 'score':   return <ScoreMockup />
     case 'court':   return <CourtMockup />
     case 'flow':    return <FlowMockup />
+    case 'brain':   return <BrainMockup />
   }
 }
 
