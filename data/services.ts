@@ -40,9 +40,9 @@ export const services: Service[] = [
   },
   {
     id: 'tournaments',
-    title: 'Live tournament systems',
+    title: 'Live scoreboards & broadcast kits',
     description:
-      'Multi-court realtime brackets, scheduling, OBS overlays — purpose-built for live competitive play.',
+      'Custom scoreboards for any sport — OBS streaming overlay, mobile score operator, public schedule site. Built per tournament, themed to your league.',
     size: 'third',
     icon: 'tournament',
     visual: 'none',
